@@ -34,4 +34,25 @@
         echo "Student fails";
     }
 
+    switch ($behavior){
+        case 5:
+            echo "Excellent behavior";
+            break;
+        case 4:
+            echo "Good behavior";
+            break;
+        case 3:
+            echo "Average behavior";
+            break;
+        case 2:
+            echo "Weak behavior";
+            break;
+        case 1:
+            echo "Bad behavior";
+            break;
+        default:
+            echo "Invalid score, please enter a valid score (0-5).";
+            break;
+    }
+
 ?>
