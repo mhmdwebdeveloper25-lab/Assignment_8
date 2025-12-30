@@ -13,4 +13,10 @@
         echo "Invalid entries";
     }
 
+    if ($score>=50 && $attendance_percentage>=75){
+        echo "Student passes";
+    } else {
+        echo "Student fails";
+    }
+
 ?>
