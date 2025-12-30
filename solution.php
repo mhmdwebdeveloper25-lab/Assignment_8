@@ -51,7 +51,7 @@
             echo "Bad behavior";
             break;
         default:
-            echo "Invalid score, please enter a valid score (0-5).";
+            echo "Invalid score, please enter a valid score (1-5).";
             break;
     }
 
