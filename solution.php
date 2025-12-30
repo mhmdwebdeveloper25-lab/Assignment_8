@@ -55,4 +55,14 @@
             break;
     }
 
+    if ($score>=80 && $score<=100 && $attendance>=75  && $behavior>=3){
+        echo "Commendation awarded";
+    } elseif($score>=50 && $score<=100 && $behavior<=2){
+        echo "Warning issued";
+    } elseif($score<50 && $attendance<50){
+        echo "Disciplinary notice";
+    } else{
+        echo "No special action";
+    }
+
 ?>
