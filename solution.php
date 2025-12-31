@@ -1,9 +1,9 @@
 <?php
 
-    $student_name = "Sara";
-    $score = 74;
-    $attendance = 45;
-    $behavior = 3;
+    $student_name = "Samy";
+    $score = 40;
+    $attendance = 70;
+    $behavior = 4;
 
     // Validate Score
     if ($score<0 || $attendance<0 || $attendance>100 || $behavior<1 || $behavior>5){
