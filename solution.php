@@ -1,5 +1,7 @@
 <?php
 
+/*------------------- Question 1 -------------------*/
+
     $student_name = "Jimy";
     $score = 114;
     $attendance = 15;
@@ -69,4 +71,46 @@
         echo "No special action";
     }
 
+/*------------------- Question 2 -------------------*/
+
+    // 1)  
+    $c = 1;
+    $c1 = 10;
+    echo "c1 = {$c1}<br>";
+    while ($c<=$c1){
+        echo $c++.",";
+    }
+
+    echo "<hr>";
+
+    // 2)
+    $c2 = 15;
+    echo "c2 = {$c2}<br>";
+    Do{echo $c2--."-";}
+    while ($c2>=1);
+
+    echo "<hr>";
+
+    // 3)
+    $c3 = 5;
+    echo "c3 = {$c3}<br>";
+    for ($counter=1; $counter<=10; $counter++){
+        echo "{$c3}x{$counter} = ".$c3*$counter."<br>";
+    }
+
+    echo "<hr>";
+
+    // 4)
+    $languages = ["HTML", "CSS", "JS"];
+
+    foreach ($languages as $indice => $val) {
+        echo "{$indice} -> {$val}<br>";
+    }
+
+    echo "<hr>";
+
+    // 5)
+    foreach ($languages as $val) {
+        echo "{$val}<br>";
+    }
 ?>
