@@ -1,18 +1,18 @@
 <?php
 
-    $student_name = "Samy";
-    $score = 40;
-    $attendance = 70;
-    $behavior = 4;
+    $student_name = "Jimy";
+    $score = 114;
+    $attendance = 15;
+    $behavior = -4;
+
+    // Print student name and scores
+    echo "Name is {$student_name}<br>Score = {$score}<br>Attendance percentage = {$attendance}<br>Behavior score = {$behavior}";
+    echo "<hr>";
 
     // Validate Score
     if ($score<0 || $attendance<0 || $attendance>100 || $behavior<1 || $behavior>5){
         echo "Invalid entries<br>";
     }
-
-    // Print student name and scores
-    echo "Name is {$student_name}<br>Score = {$score}<br>Attendance percentage = {$attendance}<br>Behavior score = {$behavior}";
-    echo "<hr>";
 
     // Pass / Fail and Letter grade (if passed)
     if ($score>=50 && $attendance>=75){
